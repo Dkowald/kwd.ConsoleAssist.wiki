@@ -59,7 +59,7 @@ public class MyCmd{
 
   public void Other() => 0;
 }
-``
+```
 This causes problems since the first positional argument
 could be used as a parameter to run or as sub command Other.
 
